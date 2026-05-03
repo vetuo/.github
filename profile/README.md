@@ -1,21 +1,19 @@
 # vetuo
 
-**Software, built with craft.**
+**Building software that works.**
 
-We design and develop high-performance applications with Elixir and AI — systems that perform, scale, and last.
+We're a small studio building thoughtful software products — simple, useful, and built to last.
 
 ---
 
-### What we do
+### Products
 
-**Elixir & Phoenix** — Real-time, fault-tolerant systems built on the BEAM VM. From WebSocket-powered dashboards to distributed microservices.
+**[ListenToX](https://listentox.com)** — Your X timeline, as a podcast. Turns your X feed into a private podcast with natural voices. Now available.
 
-**AI & Machine Learning** — Practical AI solutions that create real business value. LLMs, RAG, fine-tuning, and intelligent automation.
+**[Podsee](https://pods.ee)** — Understand any podcast, in seconds. AI-powered transcripts, mindmaps, summaries, and chat for any podcast episode.
 
 ---
 
 ### Get in touch
 
-Have a project in mind? [hi@vetuo.com](mailto:hi@vetuo.com)
-
-gonglexin.com · [GitHub](https://github.com/gonglexin)
+[hi@vetuo.com](mailto:hi@vetuo.com) · [vetuo.com](https://vetuo.com)
